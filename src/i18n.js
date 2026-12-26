@@ -21,6 +21,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Cancel",
+    lblStgBackup:                           "Settings",
+    msgStgBackupHint:                       "Saves your settings and lists in one file, to keep as a backup or to move to another computer.",
+    btnStgBackupExport:                     "Export…",
+    btnStgBackupImport:                     "Import…",
+    ttlStgBackupAsk:                        "Import settings?",
+    msgStgBackupAsk:                        "Your current settings and lists are replaced by the ones in the file. A copy of the current ones is kept in the app's data folder.",
+    btnStgBackupCancel:                     "Cancel",
+    btnStgBackupReplace:                    "Replace",
+    msgStgBackupImported:                   "Settings imported.",
+    msgStgBackupOtherApp:                   "This file was exported by another app.",
+    msgStgBackupBadFile:                    "This file is not a settings export that can be read. Nothing was changed.",
+    msgStgBackupFailed:                     "The file could not be written. Nothing was changed.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "New version available:",
@@ -162,6 +174,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Annuler",
+    lblStgBackup:                           "Paramètres",
+    msgStgBackupHint:                       "Enregistre vos paramètres et listes dans un seul fichier, à conserver en sauvegarde ou à transférer sur un autre ordinateur.",
+    btnStgBackupExport:                     "Exporter…",
+    btnStgBackupImport:                     "Importer…",
+    ttlStgBackupAsk:                        "Importer les paramètres ?",
+    msgStgBackupAsk:                        "Vos paramètres et listes actuels seront remplacés par ceux du fichier. Une copie des paramètres actuels est conservée dans le dossier de données de l'application.",
+    btnStgBackupCancel:                     "Annuler",
+    btnStgBackupReplace:                    "Remplacer",
+    msgStgBackupImported:                   "Paramètres importés.",
+    msgStgBackupOtherApp:                   "Ce fichier a été exporté par une autre application.",
+    msgStgBackupBadFile:                    "Ce fichier n'est pas un export de paramètres lisible. Rien n'a été modifié.",
+    msgStgBackupFailed:                     "Impossible d'écrire le fichier. Rien n'a été modifié.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nouvelle version disponible :",
@@ -302,6 +326,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Abbrechen",
+    lblStgBackup:                           "Einstellungen",
+    msgStgBackupHint:                       "Speichert Ihre Einstellungen und Listen in einer Datei, um sie als Backup zu behalten oder auf einen anderen Computer zu übertragen.",
+    btnStgBackupExport:                     "Exportieren…",
+    btnStgBackupImport:                     "Importieren…",
+    ttlStgBackupAsk:                        "Einstellungen importieren?",
+    msgStgBackupAsk:                        "Deine aktuellen Einstellungen und Listen werden durch die aus der Datei ersetzt. Eine Kopie der aktuellen wird im Datenordner der App gespeichert.",
+    btnStgBackupCancel:                     "Abbrechen",
+    btnStgBackupReplace:                    "Ersetzen",
+    msgStgBackupImported:                   "Einstellungen importiert.",
+    msgStgBackupOtherApp:                   "Diese Datei wurde von einer anderen App exportiert.",
+    msgStgBackupBadFile:                    "Diese Datei ist kein lesbarer Einstellungsexport. Es wurde nichts geändert.",
+    msgStgBackupFailed:                     "Die Datei konnte nicht geschrieben werden. Es wurde nichts geändert.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Neue Version verfügbar:",
@@ -442,6 +478,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Cancelar",
+    lblStgBackup:                           "Configuración",
+    msgStgBackupHint:                       "Guarda tu configuración y listas en un solo archivo para conservarlas como copia de seguridad o moverlas a otro ordenador.",
+    btnStgBackupExport:                     "Exportar…",
+    btnStgBackupImport:                     "Importar…",
+    ttlStgBackupAsk:                        "¿Importar configuración?",
+    msgStgBackupAsk:                        "Tus listas y ajustes actuales serán reemplazados por los del archivo. Se mantendrá una copia de los actuales en la carpeta de datos de la aplicación.",
+    btnStgBackupCancel:                     "Cancelar",
+    btnStgBackupReplace:                    "Reemplazar",
+    msgStgBackupImported:                   "Ajustes importados.",
+    msgStgBackupOtherApp:                   "Este archivo fue exportado por otra aplicación.",
+    msgStgBackupBadFile:                    "Este archivo no es una exportación de configuración legible. No se ha cambiado nada.",
+    msgStgBackupFailed:                     "No se pudo escribir el archivo. No se ha cambiado nada.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nueva versión disponible:",
@@ -582,6 +630,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Cancelar",
+    lblStgBackup:                           "Configurações",
+    msgStgBackupHint:                       "Salva suas configurações e listas em um único arquivo, para guardar como backup ou mover para outro computador.",
+    btnStgBackupExport:                     "Exportar…",
+    btnStgBackupImport:                     "Importar…",
+    ttlStgBackupAsk:                        "Importar configurações?",
+    msgStgBackupAsk:                        "Suas configurações e listas atuais serão substituídas pelas do arquivo. Uma cópia das atuais será mantida na pasta de dados do aplicativo.",
+    btnStgBackupCancel:                     "Cancelar",
+    btnStgBackupReplace:                    "Substituir",
+    msgStgBackupImported:                   "Configurações importadas.",
+    msgStgBackupOtherApp:                   "Este arquivo foi exportado por outro aplicativo.",
+    msgStgBackupBadFile:                    "Este arquivo não é uma exportação de configurações válida. Nada foi alterado.",
+    msgStgBackupFailed:                     "Não foi possível gravar o arquivo. Nada foi alterado.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nova versão disponível:",
@@ -722,6 +782,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Cancelar",
+    lblStgBackup:                           "Definições",
+    msgStgBackupHint:                       "Guarda as suas definições e listas num único ficheiro, para conservar como cópia de segurança ou mover para outro computador.",
+    btnStgBackupExport:                     "Exportar…",
+    btnStgBackupImport:                     "Importar…",
+    ttlStgBackupAsk:                        "Importar definições?",
+    msgStgBackupAsk:                        "As suas definições e listas atuais serão substituídas pelas do ficheiro. É mantida uma cópia das atuais na pasta de dados da aplicação.",
+    btnStgBackupCancel:                     "Cancelar",
+    btnStgBackupReplace:                    "Substituir",
+    msgStgBackupImported:                   "Definições importadas.",
+    msgStgBackupOtherApp:                   "Este ficheiro foi exportado por outra aplicação.",
+    msgStgBackupBadFile:                    "Este ficheiro não é uma exportação de definições legível. Nada foi alterado.",
+    msgStgBackupFailed:                     "Não foi possível escrever o ficheiro. Nada foi alterado.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nova versão disponível:",
@@ -862,6 +934,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Annulla",
+    lblStgBackup:                           "Impostazioni",
+    msgStgBackupHint:                       "Salva le tue impostazioni e liste in un unico file, da conservare come backup o da spostare su un altro computer.",
+    btnStgBackupExport:                     "Esporta…",
+    btnStgBackupImport:                     "Importa…",
+    ttlStgBackupAsk:                        "Vuoi importare le impostazioni?",
+    msgStgBackupAsk:                        "Le impostazioni e gli elenchi attuali verranno sostituiti da quelli presenti nel file. Una copia di quelli attuali viene conservata nella cartella dati dell'applicazione.",
+    btnStgBackupCancel:                     "Annulla",
+    btnStgBackupReplace:                    "Sostituisci",
+    msgStgBackupImported:                   "Impostazioni importate.",
+    msgStgBackupOtherApp:                   "Questo file è stato esportato da un'altra applicazione.",
+    msgStgBackupBadFile:                    "Questo file non è un'esportazione di impostazioni leggibile. Non è stato modificato nulla.",
+    msgStgBackupFailed:                     "Impossibile scrivere il file. Non è stato modificato nulla.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nuova versione disponibile:",
@@ -1002,6 +1086,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Annuleren",
+    lblStgBackup:                           "Instellingen",
+    msgStgBackupHint:                       "Slaat je instellingen en lijsten op in één bestand, om te bewaren als reservekopie of om naar een andere computer te verplaatsen.",
+    btnStgBackupExport:                     "Exporteren…",
+    btnStgBackupImport:                     "Importeren…",
+    ttlStgBackupAsk:                        "Instellingen importeren?",
+    msgStgBackupAsk:                        "Je huidige instellingen en lijsten worden vervangen door die in het bestand. Een kopie van de huidige wordt bewaard in de datamap van de app.",
+    btnStgBackupCancel:                     "Annuleren",
+    btnStgBackupReplace:                    "Vervangen",
+    msgStgBackupImported:                   "Instellingen geïmporteerd.",
+    msgStgBackupOtherApp:                   "Dit bestand is geëxporteerd door een andere app.",
+    msgStgBackupBadFile:                    "Dit bestand is geen leesbare instellingsexport. Er is niets gewijzigd.",
+    msgStgBackupFailed:                     "Kan het bestand niet wegschrijven. Er is niets gewijzigd.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nieuwe versie beschikbaar:",
@@ -1142,6 +1238,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Отмена",
+    lblStgBackup:                           "Настройки",
+    msgStgBackupHint:                       "Сохраняет ваши настройки и списки в один файл для создания резервной копии или переноса на другой компьютер.",
+    btnStgBackupExport:                     "Экспорт…",
+    btnStgBackupImport:                     "Импорт…",
+    ttlStgBackupAsk:                        "Импортировать настройки?",
+    msgStgBackupAsk:                        "Ваши текущие настройки и списки будут заменены содержимым файла. Копия текущих настроек сохранена в папке данных приложения.",
+    btnStgBackupCancel:                     "Отмена",
+    btnStgBackupReplace:                    "Заменить",
+    msgStgBackupImported:                   "Настройки импортированы.",
+    msgStgBackupOtherApp:                   "Этот файл был экспортирован другим приложением.",
+    msgStgBackupBadFile:                    "Этот файл не является читаемым экспортом настроек. Ничего не было изменено.",
+    msgStgBackupFailed:                     "Не удалось записать файл. Ничего не было изменено.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Доступна новая версия:",
@@ -1282,6 +1390,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Скасувати",
+    lblStgBackup:                           "Налаштування",
+    msgStgBackupHint:                       "Зберігає ваші налаштування та списки в один файл для збереження як резервної копії або перенесення на інший комп'ютер.",
+    btnStgBackupExport:                     "Експортувати…",
+    btnStgBackupImport:                     "Імпортувати…",
+    ttlStgBackupAsk:                        "Імпортувати налаштування?",
+    msgStgBackupAsk:                        "Ваші поточні налаштування та списки будуть замінені на ті, що у файлі. Копія поточних зберігається в папці даних програми.",
+    btnStgBackupCancel:                     "Скасувати",
+    btnStgBackupReplace:                    "Замінити",
+    msgStgBackupImported:                   "Налаштування імпортовано.",
+    msgStgBackupOtherApp:                   "Цей файл було експортовано іншою програмою.",
+    msgStgBackupBadFile:                    "Цей файл не є читабельним експортом налаштувань. Нічого не змінено.",
+    msgStgBackupFailed:                     "Не вдалося записати файл. Нічого не змінено.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Доступна нова версія:",
@@ -1422,6 +1542,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Anuluj",
+    lblStgBackup:                           "Ustawienia",
+    msgStgBackupHint:                       "Zapisuje ustawienia i listy w jednym pliku, do zachowania jako kopia zapasowa lub przeniesienia na inny komputer.",
+    btnStgBackupExport:                     "Eksportuj…",
+    btnStgBackupImport:                     "Importuj…",
+    ttlStgBackupAsk:                        "Zaimportować ustawienia?",
+    msgStgBackupAsk:                        "Twoje obecne ustawienia i listy zostaną zastąpione tymi z pliku. Kopia obecnych ustawień zostanie zachowana w folderze danych aplikacji.",
+    btnStgBackupCancel:                     "Anuluj",
+    btnStgBackupReplace:                    "Zastąp",
+    msgStgBackupImported:                   "Zaimportowano ustawienia.",
+    msgStgBackupOtherApp:                   "Ten plik został wyeksportowany przez inną aplikację.",
+    msgStgBackupBadFile:                    "Ten plik nie jest poprawnym eksportem ustawień. Nic nie zmieniono.",
+    msgStgBackupFailed:                     "Nie udało się zapisać pliku. Nic nie zmieniono.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Dostępna nowa wersja:",
@@ -1562,6 +1694,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Anulează",
+    lblStgBackup:                           "Setări",
+    msgStgBackupHint:                       "Salvează setările și listele într-un singur fișier, pentru a le păstra ca backup sau a le muta pe alt computer.",
+    btnStgBackupExport:                     "Exportă…",
+    btnStgBackupImport:                     "Importă…",
+    ttlStgBackupAsk:                        "Importați setările?",
+    msgStgBackupAsk:                        "Setările și listele dvs. actuale vor fi înlocuite cu cele din fișier. O copie a celor actuale este păstrată în dosarul de date al aplicației.",
+    btnStgBackupCancel:                     "Anulare",
+    btnStgBackupReplace:                    "Înlocuire",
+    msgStgBackupImported:                   "Setări importate.",
+    msgStgBackupOtherApp:                   "Acest fișier a fost exportat de o altă aplicație.",
+    msgStgBackupBadFile:                    "Acest fișier nu este un export de setări citibil. Nimic nu a fost modificat.",
+    msgStgBackupFailed:                     "Fișierul nu a putut fi scris. Nimic nu a fost modificat.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Versiune nouă disponibilă:",
@@ -1702,6 +1846,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Avbryt",
+    lblStgBackup:                           "Inställningar",
+    msgStgBackupHint:                       "Sparar dina inställningar och listor i en enda fil, för att behålla som säkerhetskopia eller flytta till en annan dator.",
+    btnStgBackupExport:                     "Exportera…",
+    btnStgBackupImport:                     "Importera…",
+    ttlStgBackupAsk:                        "Importera inställningar?",
+    msgStgBackupAsk:                        "Dina aktuella inställningar och listor ersätts av de i filen. En kopia av de nuvarande sparas i appens datamapp.",
+    btnStgBackupCancel:                     "Avbryt",
+    btnStgBackupReplace:                    "Ersätt",
+    msgStgBackupImported:                   "Inställningar importerade.",
+    msgStgBackupOtherApp:                   "Den här filen exporterades av en annan app.",
+    msgStgBackupBadFile:                    "Den här filen är inte en läsbar inställningsexport. Ingenting ändrades.",
+    msgStgBackupFailed:                     "Det gick inte att skriva filen. Ingenting ändrades.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Ny version tillgänglig:",
@@ -1842,6 +1998,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Avbryt",
+    lblStgBackup:                           "Innstillinger",
+    msgStgBackupHint:                       "Lagrer innstillinger og lister i én fil, for å beholde som sikkerhetskopi eller flytte til en annen datamaskin.",
+    btnStgBackupExport:                     "Eksporter…",
+    btnStgBackupImport:                     "Importer…",
+    ttlStgBackupAsk:                        "Vil du importere innstillinger?",
+    msgStgBackupAsk:                        "Dine gjeldende innstillinger og lister erstattes av de i filen. En kopi av de gjeldende beholdes i appens datamappe.",
+    btnStgBackupCancel:                     "Avbryt",
+    btnStgBackupReplace:                    "Erstatt",
+    msgStgBackupImported:                   "Innstillinger importert.",
+    msgStgBackupOtherApp:                   "Denne filen ble eksportert av en annen app.",
+    msgStgBackupBadFile:                    "Denne filen er ikke en lesbar innstillingsexport. Ingenting ble endret.",
+    msgStgBackupFailed:                     "Kunne ikke skrive filen. Ingenting ble endret.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Ny versjon tilgjengelig:",
@@ -1982,6 +2150,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "İptal",
+    lblStgBackup:                           "Ayarlar",
+    msgStgBackupHint:                       "Ayarlarınızı ve listelerinizi yedek olarak saklamak veya başka bir bilgisayara taşımak için tek bir dosyada kaydeder.",
+    btnStgBackupExport:                     "Dışa aktar…",
+    btnStgBackupImport:                     "İçe aktar…",
+    ttlStgBackupAsk:                        "Ayarlar içe aktarılsın mı?",
+    msgStgBackupAsk:                        "Mevcut ayarlarınız ve listeleriniz dosyadakilerle değiştirilecektir. Mevcut olanların bir kopyası uygulamanın veri klasöründe saklanır.",
+    btnStgBackupCancel:                     "İptal",
+    btnStgBackupReplace:                    "Değiştir",
+    msgStgBackupImported:                   "Ayarlar içeri aktarıldı.",
+    msgStgBackupOtherApp:                   "Bu dosya başka bir uygulama tarafından dışa aktarıldı.",
+    msgStgBackupBadFile:                    "Bu dosya okunabilir bir ayar dışa aktarımı değil. Hiçbir şey değiştirilmedi.",
+    msgStgBackupFailed:                     "Dosya yazılamadı. Hiçbir şey değiştirilmedi.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Yeni sürüm mevcut:",
@@ -2122,6 +2302,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Odustani",
+    lblStgBackup:                           "Postavke",
+    msgStgBackupHint:                       "Sprema vaše postavke i liste u jednu datoteku, kako biste je zadržali kao sigurnosnu kopiju ili prenijeli na drugo računalo.",
+    btnStgBackupExport:                     "Izvezi…",
+    btnStgBackupImport:                     "Uvezi…",
+    ttlStgBackupAsk:                        "Uvesti postavke?",
+    msgStgBackupAsk:                        "Vaše trenutne postavke i liste bit će zamijenjene onima u datoteci. Kopija trenutnih pohranjena je u mapu s podacima aplikacije.",
+    btnStgBackupCancel:                     "Odustani",
+    btnStgBackupReplace:                    "Zamijeni",
+    msgStgBackupImported:                   "Postavke uvezene.",
+    msgStgBackupOtherApp:                   "Ovu je datoteku izvezla druga aplikacija.",
+    msgStgBackupBadFile:                    "Ova datoteka nije čitljiv izvoz postavki. Ništa nije promijenjeno.",
+    msgStgBackupFailed:                     "Nije moguće zapisati datoteku. Ništa nije promijenjeno.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nova verzija dostupna:",
@@ -2262,6 +2454,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Ακύρωση",
+    lblStgBackup:                           "Ρυθμίσεις",
+    msgStgBackupHint:                       "Αποθηκεύει τις ρυθμίσεις και τις λίστες σας σε ένα αρχείο, για φύλαξη ως αντίγραφο ασφαλείας ή μεταφορά σε άλλο υπολογιστή.",
+    btnStgBackupExport:                     "Εξαγωγή…",
+    btnStgBackupImport:                     "Εισαγωγή…",
+    ttlStgBackupAsk:                        "Εισαγωγή ρυθμίσεων;",
+    msgStgBackupAsk:                        "Οι τρέχουσες ρυθμίσεις και λίστες σας θα αντικατασταθούν από αυτές στο αρχείο. Ένα αντίγραφο των τρεχουσών διατηρείται στον φάκελο δεδομένων της εφαρμογής.",
+    btnStgBackupCancel:                     "Άκυρο",
+    btnStgBackupReplace:                    "Αντικατάσταση",
+    msgStgBackupImported:                   "Οι ρυθμίσεις εισήχθησαν.",
+    msgStgBackupOtherApp:                   "Αυτό το αρχείο εξήχθη από άλλη εφαρμογή.",
+    msgStgBackupBadFile:                    "Αυτό το αρχείο δεν είναι έγκυρη εξαγωγή ρυθμίσεων. Δεν άλλαξε τίποτα.",
+    msgStgBackupFailed:                     "Δεν ήταν δυνατή η εγγραφή του αρχείου. Δεν άλλαξε τίποτα.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Νέα έκδοση διαθέσιμη:",
@@ -2402,6 +2606,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "ביטול",
+    lblStgBackup:                           "הגדרות",
+    msgStgBackupHint:                       "שומר את ההגדרות והרשימות שלך בקובץ אחד, לשמירה כגיבוי או להעברה למחשב אחר.",
+    btnStgBackupExport:                     "ייצוא…",
+    btnStgBackupImport:                     "ייבוא…",
+    ttlStgBackupAsk:                        "ייבוא הגדרות?",
+    msgStgBackupAsk:                        "ההגדרות והרשימות הנוכחיות שלך יוחלפו באלו שקובץ. עותק של הנוכחיים נשמר בתיקיית הנתונים של האפליקציה.",
+    btnStgBackupCancel:                     "ביטול",
+    btnStgBackupReplace:                    "החلاف",
+    msgStgBackupImported:                   "ההגדרות יובא.",
+    msgStgBackupOtherApp:                   "קובץ זה יוצא על ידי יישום אחר.",
+    msgStgBackupBadFile:                    "קובץ זה אינו ייצוא הגדרות שניתן לקרוא. דבר לא שונה.",
+    msgStgBackupFailed:                     "לא ניתן לכתוב את הקובץ. דבר לא שונה.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "גרסה חדשה זמינה:",
@@ -2542,6 +2758,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "إلغاء",
+    lblStgBackup:                           "الإعدادات",
+    msgStgBackupHint:                       "يحفظ إعداداتك وقوائمك في ملف واحد للاحتفاظ به كنسخة احتياطية أو للانتقال إلى جهاز آخر.",
+    btnStgBackupExport:                     "تصدير…",
+    btnStgBackupImport:                     "استيراد…",
+    ttlStgBackupAsk:                        "استيراد الإعدادات؟",
+    msgStgBackupAsk:                        "سيتم استبدال إعداداتك وقوائمك الحالية بالملف الموجود. تم الاحتفاظ بننسخة من الإعدادات الحالية في مجلد بيانات التطبيق.",
+    btnStgBackupCancel:                     "إلغاء",
+    btnStgBackupReplace:                    "استبدال",
+    msgStgBackupImported:                   "تم استيراد الإعدادات.",
+    msgStgBackupOtherApp:                   "تم تصدير هذا الملف بواسطة تطبيق آخر.",
+    msgStgBackupBadFile:                    "هذا الملف ليس تصديراً للإعدادات يمكن قراءته. لم يتم تغيير شيء.",
+    msgStgBackupFailed:                     "تعذر كتابة الملف. لم يتم تغيير شيء.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "إصدار جديد متوفر:",
@@ -2682,6 +2910,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "لغو",
+    lblStgBackup:                           "تنظیمات",
+    msgStgBackupHint:                       "تنظیمات و فهرست‌های شما را در یک فایل ذخیره می‌کند تا به‌عنوان نسخه پشتیبان نگه دارید یا به رایانه دیگری منتقل کنید.",
+    btnStgBackupExport:                     "صصدور…",
+    btnStgBackupImport:                     "وارد کردن…",
+    ttlStgBackupAsk:                        "تنظیمات وارد شوند؟",
+    msgStgBackupAsk:                        "تنظیمات و فهرست‌های فعلی شما با موارد موجود در فایل جایگزین می‌شوند. یک نسخه از تنظیمات فعلی در پوشه داده‌های برنامه ذخیره می‌شود.",
+    btnStgBackupCancel:                     "لغو",
+    btnStgBackupReplace:                    "جایگزین کردن",
+    msgStgBackupImported:                   "تنظیمات وارد شد.",
+    msgStgBackupOtherApp:                   "این فایل توسط برنامه دیگری صادر شده است.",
+    msgStgBackupBadFile:                    "این فایل خروجی تنظیمات قابل خواندنی نیست. چیزی تغییر نکرد.",
+    msgStgBackupFailed:                     "نوشتن فایل امکان‌پذیر نبود. چیزی تغییر نکرد.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "نسخه جدید موجود است:",
@@ -2822,6 +3062,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "取消",
+    lblStgBackup:                           "设置",
+    msgStgBackupHint:                       "将你的设置和列表保存到一个文件中，以便用作备份或转移到另一台电脑上。",
+    btnStgBackupExport:                     "导出…",
+    btnStgBackupImport:                     "导入…",
+    ttlStgBackupAsk:                        "导入设置？",
+    msgStgBackupAsk:                        "当前的设置和列表将被文件中的内容替换。当前设置的副本将保留在应用的数据文件夹中。",
+    btnStgBackupCancel:                     "取消",
+    btnStgBackupReplace:                    "替换",
+    msgStgBackupImported:                   "设置已导入。",
+    msgStgBackupOtherApp:                   "此文件由另一个应用导出。",
+    msgStgBackupBadFile:                    "此文件不是可读取的设置导出文件。未做任何更改。",
+    msgStgBackupFailed:                     "无法写入文件。未做任何更改。",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "新版本可用:",
@@ -2962,6 +3214,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "取消",
+    lblStgBackup:                           "設定",
+    msgStgBackupHint:                       "將您的設定與清單儲存至單一檔案中，以便作為備份保留或移至另一部電腦。",
+    btnStgBackupExport:                     "匯出…",
+    btnStgBackupImport:                     "匯入…",
+    ttlStgBackupAsk:                        "要匯入設定嗎？",
+    msgStgBackupAsk:                        "您目前的設定和清單將被檔案中的內容取代。目前設定的副本將保留在應用程式的資料資料夾中。",
+    btnStgBackupCancel:                     "取消",
+    btnStgBackupReplace:                    "取代",
+    msgStgBackupImported:                   "設定已匯入。",
+    msgStgBackupOtherApp:                   "此檔案由其他應用程式匯出。",
+    msgStgBackupBadFile:                    "此檔案不是可讀取的設定匯出檔。未做任何變更。",
+    msgStgBackupFailed:                     "無法寫入檔案。未做任何變更。",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "新版本可用:",
@@ -3102,6 +3366,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "キャンセル",
+    lblStgBackup:                           "設定",
+    msgStgBackupHint:                       "設定とリストを1つのファイルに保存し、バックアップとして保管したり別のパソコンに移行したりできます。",
+    btnStgBackupExport:                     "エクスポート…",
+    btnStgBackupImport:                     "インポート…",
+    ttlStgBackupAsk:                        "設定をインポートしますか？",
+    msgStgBackupAsk:                        "現在の設定とリストはファイル内のものに置き換えられます。現在の設定のコピーはアプリのデータフォルダに保存されます。",
+    btnStgBackupCancel:                     "キャンセル",
+    btnStgBackupReplace:                    "置き換え",
+    msgStgBackupImported:                   "設定をインポートしました。",
+    msgStgBackupOtherApp:                   "このファイルは別のアプリによってエクスポートされました。",
+    msgStgBackupBadFile:                    "このファイルは読み込み可能な設定のエクスポートではありません。何も変更されませんでした。",
+    msgStgBackupFailed:                     "ファイルを書き込めませんでした。何も変更されませんでした。",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "新しいバージョンが利用可能です:",
@@ -3242,6 +3518,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "취소",
+    lblStgBackup:                           "설정",
+    msgStgBackupHint:                       "설정과 목록을 하나의 파일로 저장하여 백업용으로 보관하거나 다른 컴퓨터로 옮길 수 있습니다.",
+    btnStgBackupExport:                     "내보내기…",
+    btnStgBackupImport:                     "가져오기…",
+    ttlStgBackupAsk:                        "설정을 가져오시겠습니까?",
+    msgStgBackupAsk:                        "현재 설정과 목록이 파일에 있는 항목으로 바뀝니다. 현재 설정의 사본은 앱 데이터 폴더에 보관됩니다.",
+    btnStgBackupCancel:                     "취소",
+    btnStgBackupReplace:                    "바꾸기",
+    msgStgBackupImported:                   "설정을 가져왔습니다.",
+    msgStgBackupOtherApp:                   "이 파일은 다른 앱에서 내보낸 파일입니다.",
+    msgStgBackupBadFile:                    "이 파일은 읽을 수 있는 설정 내보내기가 아닙니다. 변경된 내용이 없습니다.",
+    msgStgBackupFailed:                     "파일을 쓸 수 없습니다. 변경된 내용이 없습니다.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "새 버전 사용 가능:",
@@ -3382,6 +3670,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Hủy",
+    lblStgBackup:                           "Cài đặt",
+    msgStgBackupHint:                       "Lưu cài đặt và danh sách của bạn vào một tệp duy nhất, để giữ làm bản sao lưu hoặc chuyển sang máy tính khác.",
+    btnStgBackupExport:                     "Xuất…",
+    btnStgBackupImport:                     "Nhập…",
+    ttlStgBackupAsk:                        "Nhập cài đặt?",
+    msgStgBackupAsk:                        "Cài đặt và danh sách hiện tại của bạn sẽ được thay thế bằng dữ liệu trong tệp. Một bản sao của dữ liệu hiện tại sẽ được lưu trong thư mục dữ liệu của ứng dụng.",
+    btnStgBackupCancel:                     "Hủy",
+    btnStgBackupReplace:                    "Thay thế",
+    msgStgBackupImported:                   "Đã nhập cài đặt.",
+    msgStgBackupOtherApp:                   "Tệp này đã được xuất bởi một ứng dụng khác.",
+    msgStgBackupBadFile:                    "Tệp này không phải là bản xuất cài đặt có thể đọc được. Không có gì thay đổi.",
+    msgStgBackupFailed:                     "Không thể ghi tệp. Không có gì thay đổi.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Phiên bản mới có sẵn:",
@@ -3522,6 +3822,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "ยกเลิก",
+    lblStgBackup:                           "การตั้งค่า",
+    msgStgBackupHint:                       "บันทึกการตั้งค่าและรายการของคุณไว้ในไฟล์เดียวเพื่อเก็บไว้เป็นข้อมูลสำรองหรือย้ายไปยังคอมพิวเตอร์เครื่องอื่น",
+    btnStgBackupExport:                     "ส่งออก…",
+    btnStgBackupImport:                     "นำเข้า…",
+    ttlStgBackupAsk:                        "นำเข้าการตั้งค่าหรือไม่",
+    msgStgBackupAsk:                        "การตั้งค่าและรายการปัจจุบันของคุณจะถูกแทนที่ด้วยข้อมูลในไฟล์ สำเนาของข้อมูลปัจจุบันจะถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป",
+    btnStgBackupCancel:                     "ยกเลิก",
+    btnStgBackupReplace:                    "แทนที่",
+    msgStgBackupImported:                   "นำเข้าการตั้งค่าแล้ว",
+    msgStgBackupOtherApp:                   "ไฟล์นี้ถูกส่งออกโดยแอปอื่น",
+    msgStgBackupBadFile:                    "ไฟล์นี้ไม่ใช่การส่งออกการตั้งค่าที่อ่านได้ ไม่มีอะไรเปลี่ยนแปลง",
+    msgStgBackupFailed:                     "ไม่สามารถเขียนไฟล์ได้ ไม่มีอะไรเปลี่ยนแปลง",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "มีเวอร์ชันใหม่:",
@@ -3662,6 +3974,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Batal",
+    lblStgBackup:                           "Pengaturan",
+    msgStgBackupHint:                       "Menyimpan pengaturan dan daftar Anda dalam satu file, untuk disimpan sebagai cadangan atau dipindah ke komputer lain.",
+    btnStgBackupExport:                     "Ekspor…",
+    btnStgBackupImport:                     "Impor…",
+    ttlStgBackupAsk:                        "Impor pengaturan?",
+    msgStgBackupAsk:                        "Pengaturan dan daftar Anda saat ini akan digantikan oleh yang ada di file. Salinan pengaturan saat ini disimpan di folder data aplikasi.",
+    btnStgBackupCancel:                     "Batal",
+    btnStgBackupReplace:                    "Ganti",
+    msgStgBackupImported:                   "Pengaturan berhasil diimpor.",
+    msgStgBackupOtherApp:                   "Berkas ini diekspor oleh aplikasi lain.",
+    msgStgBackupBadFile:                    "Berkas ini bukan ekspor pengaturan yang dapat dibaca. Tidak ada yang diubah.",
+    msgStgBackupFailed:                     "Berkas tidak dapat ditulis. Tidak ada yang diubah.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Versi baru tersedia:",
@@ -3802,6 +4126,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Cancel·la",
+    lblStgBackup:                           "Configuració",
+    msgStgBackupHint:                       "Desa la configuració i les llistes en un sol fitxer, per desar-la com a còpia de seguretat o moure-la a un altre ordinador.",
+    btnStgBackupExport:                     "Exporta…",
+    btnStgBackupImport:                     "Importa…",
+    ttlStgBackupAsk:                        "Voleu importar la configuració?",
+    msgStgBackupAsk:                        "La configuració i les llistes actuals se substituiran per les del fitxer. Se n'ha guardat una còpia a la carpeta de dades de l'aplicació.",
+    btnStgBackupCancel:                     "Cancel·la",
+    btnStgBackupReplace:                    "Reemplaça",
+    msgStgBackupImported:                   "Configuració importada.",
+    msgStgBackupOtherApp:                   "Aquest fitxer l'ha exportat una altra aplicació.",
+    msgStgBackupBadFile:                    "Aquest fitxer no és una exportació de configuració llegible. No s'ha canviat res.",
+    msgStgBackupFailed:                     "No s'ha pogut escriure el fitxer. No s'ha canviat res.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nova versió disponible:",
@@ -3942,6 +4278,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Zrušit",
+    lblStgBackup:                           "Nastavení",
+    msgStgBackupHint:                       "Uloží vaše nastavení a seznamy do jednoho souboru pro použití jako záloha nebo přenos do jiného počítače.",
+    btnStgBackupExport:                     "Exportovat…",
+    btnStgBackupImport:                     "Importovat…",
+    ttlStgBackupAsk:                        "Importovat nastavení?",
+    msgStgBackupAsk:                        "Vaše aktuální nastavení a seznamy budou nahrazeny těmi v souboru. Kopie aktuálních je uložena ve složce dat aplikace.",
+    btnStgBackupCancel:                     "Zrušit",
+    btnStgBackupReplace:                    "Nahradit",
+    msgStgBackupImported:                   "Nastavení bylo importováno.",
+    msgStgBackupOtherApp:                   "Tento soubor byl exportován jinou aplikací.",
+    msgStgBackupBadFile:                    "Tento soubor není čitelným exportem nastavení. Nic nebylo změněno.",
+    msgStgBackupFailed:                     "Soubor se nepodařilo zapsat. Nic nebylo změněno.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nová verze je k dispozici:",
@@ -4082,6 +4430,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Annuller",
+    lblStgBackup:                           "Indstillinger",
+    msgStgBackupHint:                       "Gemmer dine indstillinger og lister i én fil, så du kan beholde den som en sikkerhedskopi eller flytte den til en anden computer.",
+    btnStgBackupExport:                     "Eksporter…",
+    btnStgBackupImport:                     "Importer…",
+    ttlStgBackupAsk:                        "Vil du importere indstillinger?",
+    msgStgBackupAsk:                        "Dine nuværende indstillinger og lister erstattes af dem i filen. En kopi af de nuværende gemmes i appens datamappe.",
+    btnStgBackupCancel:                     "Annuller",
+    btnStgBackupReplace:                    "Erstat",
+    msgStgBackupImported:                   "Indstillinger importeret.",
+    msgStgBackupOtherApp:                   "Denne fil blev eksporteret af en anden app.",
+    msgStgBackupBadFile:                    "Denne fil er ikke et indstillingsexport, der kan læses. Intet blev ændret.",
+    msgStgBackupFailed:                     "Filen kunne ikke skrives. Intet blev ændret.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Ny version tilgængelig:",
@@ -4222,6 +4582,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Peruuta",
+    lblStgBackup:                           "Asetukset",
+    msgStgBackupHint:                       "Tallentaa asetukset ja luettelot yhteen tiedostoon varmuuskopioksi tai toiselle tietokoneelle siirrettäväksi.",
+    btnStgBackupExport:                     "Vie…",
+    btnStgBackupImport:                     "Tuo…",
+    ttlStgBackupAsk:                        "Tuodaanko asetukset?",
+    msgStgBackupAsk:                        "Nykyiset asetuksesi ja luettelosi korvataan tiedoston tiedoilla. Kopio nykyisistä säilytetään sovelluksen datakansiossa.",
+    btnStgBackupCancel:                     "Peruuta",
+    btnStgBackupReplace:                    "Korvaa",
+    msgStgBackupImported:                   "Asetukset tuotu.",
+    msgStgBackupOtherApp:                   "Tämän tiedoston on vienyt toinen sovellus.",
+    msgStgBackupBadFile:                    "Tämä tiedosto ei ole luettavissa oleva asetusten vientitiedosto. Mitään ei muutettu.",
+    msgStgBackupFailed:                     "Tiedostoon kirjoittaminen epäonnistui. Mitään ei muutettu.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Uusi versio saatavilla:",
@@ -4362,6 +4734,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Batal",
+    lblStgBackup:                           "Tetapan",
+    msgStgBackupHint:                       "Menyimpan tetapan dan senarai anda dalam satu fail, untuk disimpan sebagai sandaran atau dipindahkan ke komputer lain.",
+    btnStgBackupExport:                     "Eksport…",
+    btnStgBackupImport:                     "Import…",
+    ttlStgBackupAsk:                        "Import tetapan?",
+    msgStgBackupAsk:                        "Tetapan dan senarai semasa anda akan digantikan dengan yang ada dalam fail. Salinan tetapan semasa disimpan dalam folder data apl.",
+    btnStgBackupCancel:                     "Batal",
+    btnStgBackupReplace:                    "Ganti",
+    msgStgBackupImported:                   "Tetapan diimport.",
+    msgStgBackupOtherApp:                   "Fail ini dieksport oleh apl lain.",
+    msgStgBackupBadFile:                    "Fail ini bukan eksport tetapan yang boleh dibaca. Tiada apa yang diubah.",
+    msgStgBackupFailed:                     "Fail tidak dapat ditulis. Tiada apa yang diubah.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Versi baharu tersedia:",
@@ -4502,6 +4886,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Չեղարկել",
+    lblStgBackup:                           "Կարգավորումներ",
+    msgStgBackupHint:                       "Պահպանում է ձեր կարգավորումներն ու ցուցակները մեկ ֆայլում՝ որպես պահուստային պատճեն պահելու կամ այլ համակարգիչ տեղափոխելու համար:",
+    btnStgBackupExport:                     "Արտահանել…",
+    btnStgBackupImport:                     "Ներմուծել…",
+    ttlStgBackupAsk:                        "Ներմուծե՞լ կարգավորումները:",
+    msgStgBackupAsk:                        "Ձեր ընթացիկ կարգավորումներն ու ցանկերը կփոխարինվեն ֆայլի պարունակությամբ: Ընթացիկների պատճենը պահվում է հավելվածի տվյալների պանակում:",
+    btnStgBackupCancel:                     "Չեղարկել",
+    btnStgBackupReplace:                    "Փոխարինել",
+    msgStgBackupImported:                   "Կարգավորումները ներմուծված են:",
+    msgStgBackupOtherApp:                   "Այս ֆայլն արտահանվել է այլ հավելվածի կողմից:",
+    msgStgBackupBadFile:                    "Այս ֆայլը կարգավորումների ընթեռնելի արտահանում չէ: Ոչինչ չի փոխվել:",
+    msgStgBackupFailed:                     "Հնարավոր չեղավ գրել ֆայլը: Ոչինչ չի փոխվել:",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Նոր տարբերակ հասանելի է:",
@@ -4642,6 +5038,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Отказ",
+    lblStgBackup:                           "Настройки",
+    msgStgBackupHint:                       "Запазва вашите настройки и списъци в един файл за архивиране или прехвърляне на друг компютър.",
+    btnStgBackupExport:                     "Експортиране…",
+    btnStgBackupImport:                     "Импортиране…",
+    ttlStgBackupAsk:                        "Импортиране на настройките?",
+    msgStgBackupAsk:                        "Текущите ви настройки и списъци ще бъдат заменени с тези от файла. Копие от текущите е запазено в папката с данни на приложението.",
+    btnStgBackupCancel:                     "Отказ",
+    btnStgBackupReplace:                    "Замяна",
+    msgStgBackupImported:                   "Настройките са импортирани.",
+    msgStgBackupOtherApp:                   "Този файл е експортиран от друго приложение.",
+    msgStgBackupBadFile:                    "Този файл не е валиден експорт на настройки. Нищо не е променено.",
+    msgStgBackupFailed:                     "Файлът не можа да бъде записан. Нищо не е променено.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Налична е нова версия:",
@@ -4782,6 +5190,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Cancelar",
+    lblStgBackup:                           "Configuración",
+    msgStgBackupHint:                       " Garda a túa configuración e as listas nun único ficheiro para conservalas como copia de seguranza ou levalas a outro ordenador.",
+    btnStgBackupExport:                     "Exportar…",
+    btnStgBackupImport:                     "Importar…",
+    ttlStgBackupAsk:                        "Queres importar a configuración?",
+    msgStgBackupAsk:                        "A súa configuración e listas actuais serán substituídas polas do ficheiro. Consérvase unha copia das actuais no cartafol de datos da aplicación.",
+    btnStgBackupCancel:                     "Cancelar",
+    btnStgBackupReplace:                    "Substituír",
+    msgStgBackupImported:                   "Configuración importada.",
+    msgStgBackupOtherApp:                   "Este ficheiro foi exportado por outra aplicación.",
+    msgStgBackupBadFile:                    "Este ficheiro non é unha exportación de configuración lexible. Non se cambiou nada.",
+    msgStgBackupFailed:                     "Non se puido escribir o ficheiro. Non se cambiou nada.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Nova versión dispoñible:",
@@ -4922,6 +5342,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Mégse",
+    lblStgBackup:                           "Beállítások",
+    msgStgBackupHint:                       "Egyetlen fájlba menti a beállításokat és listákat biztonsági mentésként, vagy egy másik számítógépre való átvitelhez.",
+    btnStgBackupExport:                     "Exportálás…",
+    btnStgBackupImport:                     "Importálás…",
+    ttlStgBackupAsk:                        "Beállítások importálása?",
+    msgStgBackupAsk:                        "A jelenlegi beállításait és listáit a fájlban lévők váltják fel. A jelenlegiek egy másolata az alkalmazás adatmappájában marad.",
+    btnStgBackupCancel:                     "Mégse",
+    btnStgBackupReplace:                    "Csere",
+    msgStgBackupImported:                   "Beállítások importálva.",
+    msgStgBackupOtherApp:                   "Ezt a fájlt egy másik alkalmazás exportálta.",
+    msgStgBackupBadFile:                    "Ez a fájl nem egy olvasható beállítás-export. Semmi sem változott.",
+    msgStgBackupFailed:                     "A fájl írása sikertelen. Semmi sem változott.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Új verzió elérhető:",
@@ -5062,6 +5494,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Atšaukti",
+    lblStgBackup:                           "Nustatymai",
+    msgStgBackupHint:                       "Išsaugo jūsų nustatymus ir sąrašus viename faile, kad galėtumėte turėti atsarginę kopiją arba perkelti į kitą kompiuterį.",
+    btnStgBackupExport:                     "Eksportuoti…",
+    btnStgBackupImport:                     "Importuoti…",
+    ttlStgBackupAsk:                        "Importuoti nustatymus?",
+    msgStgBackupAsk:                        "Dabartiniai jūsų nustatymai ir sąrašai bus pakeisti esančiais faile. Dabartinių kopija saugoma programėlės duomenų aplanke.",
+    btnStgBackupCancel:                     "Atšaukti",
+    btnStgBackupReplace:                    "Pakeisti",
+    msgStgBackupImported:                   "Nustatymai importuoti.",
+    msgStgBackupOtherApp:                   "Šį failą eksportavo kita programa.",
+    msgStgBackupBadFile:                    "Šis failas nėra skaitomas nustatymų eksportas. Niekas nebuvo pakeista.",
+    msgStgBackupFailed:                     "Nepavyko įrašyti failo. Niekas nebuvo pakeista.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Yra nauja versija:",
@@ -5202,6 +5646,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Откажи",
+    lblStgBackup:                           "Поставки",
+    msgStgBackupHint:                       "Ги зачувува вашите поставки и листи во една датотека, за да ја чувате како резервна копија или да ја префрлите на друг компјутер.",
+    btnStgBackupExport:                     "Исклучи…",
+    btnStgBackupImport:                     "Внеси…",
+    ttlStgBackupAsk:                        "Да се увозат поставките?",
+    msgStgBackupAsk:                        "Вашите тековни поставки и листи ќе бидат заменети со оние во датотеката. Копија од тековните се чува во папка со податоци на апликацијата.",
+    btnStgBackupCancel:                     "Откажи",
+    btnStgBackupReplace:                    "Замени",
+    msgStgBackupImported:                   "Поставките се увезени.",
+    msgStgBackupOtherApp:                   "Оваа datoteka e exportirana od druga aplikacija.",
+    msgStgBackupBadFile:                    "Оваа датотека не е читлив извоз на поставки. Ништо не е сменето.",
+    msgStgBackupFailed:                     "Датотеката не може да се запише. Ништо не е сменето.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Достапна е нова верзија:",
@@ -5342,6 +5798,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Откажи",
+    lblStgBackup:                           "Подешавања",
+    msgStgBackupHint:                       "Чува ваша подешавања и листе у једној датотеци, ради чувања као резервне копије или преноса на други рачунар.",
+    btnStgBackupExport:                     "Извези…",
+    btnStgBackupImport:                     "Увези…",
+    ttlStgBackupAsk:                        "Увести подешавања?",
+    msgStgBackupAsk:                        "Vaša trenutna podešavanja i liste biće zamenjeni onima u datoteci. Kopija trenutnih je sačuvana u fascikli sa podacima aplikacije.",
+    btnStgBackupCancel:                     "Otkaži",
+    btnStgBackupReplace:                    "Zameni",
+    msgStgBackupImported:                   "Podešavanja uvezena.",
+    msgStgBackupOtherApp:                   "Ову датотеку је извезла друга апликација.",
+    msgStgBackupBadFile:                    "Ова датотека није читљив извоз подешавања. Ништа није промењено.",
+    msgStgBackupFailed:                     "Није могуће уписати датотеку. Ништа није промењено.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Доступна је нова верзија:",
@@ -5482,6 +5950,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Zrušiť",
+    lblStgBackup:                           "Nastavenia",
+    msgStgBackupHint:                       "Uloží vaše nastavenia a zoznamy do jedného súboru ako zálohu alebo na prenesenie do iného počítača.",
+    btnStgBackupExport:                     "Exportovať…",
+    btnStgBackupImport:                     "Importovať…",
+    ttlStgBackupAsk:                        "Importovať nastavenia?",
+    msgStgBackupAsk:                        "Vaše aktuálne nastavenia a zoznamy budú nahradené tými v súbore. Kópia aktuálnych nastavení je uložená v dátovom priečinku aplikácie.",
+    btnStgBackupCancel:                     "Zrušiť",
+    btnStgBackupReplace:                    "Nahradiť",
+    msgStgBackupImported:                   "Nastavenia boli importované.",
+    msgStgBackupOtherApp:                   "Tento súbor bol exportovaný inou aplikáciou.",
+    msgStgBackupBadFile:                    "Tento súbor nie je čitateľným exportom nastavení. Nic nebolo zmenené.",
+    msgStgBackupFailed:                     "Súbor sa nepodarilo zapísať. Nic nebolo zmenené.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "K dispozícii je nová verzia:",
@@ -5622,6 +6102,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Prekliči",
+    lblStgBackup:                           "Nastavitve",
+    msgStgBackupHint:                       "Shrani vaše nastavitve in sezname v eno datoteko za uporabo kot varnostno kopijo ali prenos na drug računalnik.",
+    btnStgBackupExport:                     "Izvozi…",
+    btnStgBackupImport:                     "Uvozi…",
+    ttlStgBackupAsk:                        "Uvozi nastavitve?",
+    msgStgBackupAsk:                        "Vaše trenutne nastavitve in seznami bodo nadomeščeni s tistimi v datoteki. Kopija trenutnih je shranjena v mapi s podatki aplikacije.",
+    btnStgBackupCancel:                     "Prekliči",
+    btnStgBackupReplace:                    "Zamenjaj",
+    msgStgBackupImported:                   "Nastavitve uvožene.",
+    msgStgBackupOtherApp:                   "To datoteko je izvozila druga aplikacija.",
+    msgStgBackupBadFile:                    "Ta datoteka ni berljiv izvoz nastavitev. Nič ni bilo spremenjeno.",
+    msgStgBackupFailed:                     "Datoteke ni mogoče zapisati. Nič ni bilo spremenjeno.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Na voljo je nova različica:",
@@ -5762,6 +6254,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "ரத்துசெய்",
+    lblStgBackup:                           "அமைப்புகள்",
+    msgStgBackupHint:                       "காப்புப்பிரதியாக வைத்திருக்க அல்லது பிற கணினிக்கு மாற்ற உங்கள் அமைப்புகளையும் பட்டியல்களையும் ஒரே கோப்பில் சேமிக்கிறது.",
+    btnStgBackupExport:                     "ஏற்றுமதி…",
+    btnStgBackupImport:                     "இறக்குமதி…",
+    ttlStgBackupAsk:                        "அமைப்புகளை இறக்குமதி செய்யவா?",
+    msgStgBackupAsk:                        "உங்கள் தற்போதைய அமைப்புகளும் பட்டியல்களும் கோப்பில் உள்ளவைகளால் மாற்றப்படும். தற்போதையவற்றின் நகல் ஆப்ஸின் தரவு கோப்புறையில் சேமிக்கப்படும்.",
+    btnStgBackupCancel:                     "ரத்துசெய்",
+    btnStgBackupReplace:                    "மாற்று",
+    msgStgBackupImported:                   "அமைப்புகள் இறக்குமதி செய்யப்பட்டன.",
+    msgStgBackupOtherApp:                   "இந்த கோப்பு மற்றொரு பயன்பாட்டால் ஏற்றுமதி செய்யப்பட்டது.",
+    msgStgBackupBadFile:                    "இந்த கோப்பு படிக்கக்கூடிய அமைப்புகளின் ஏற்றுமதி அல்ல. எதுவும் மாற்றப்படவில்லை.",
+    msgStgBackupFailed:                     "கோப்பை எழுத முடியவில்லை. எதுவும் மாற்றப்படவில்லை.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "புதிய பதிப்பு உள்ளது:",
@@ -5902,6 +6406,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "रद्द करें",
+    lblStgBackup:                           "सेटिंग्स",
+    msgStgBackupHint:                       "बैकअप के रूप में रखने या दूसरे कंप्यूटर पर ले जाने के लिए आपकी सेटिंग और सूचियों को एक फ़ाइल में सहेजता है।",
+    btnStgBackupExport:                     "निर्यात करें…",
+    btnStgBackupImport:                     "आयात करें…",
+    ttlStgBackupAsk:                        "सेटिंग्स आयात करें?",
+    msgStgBackupAsk:                        "आपकी वर्तमान सेटिंग्स और सूचियों को फ़ाइल में मौजूद सेटिंग्स से बदल दिया जाएगा। वर्तमान सेटिंग्स की एक प्रति ऐप के डेटा फ़ोल्डर में रखी गई है।",
+    btnStgBackupCancel:                     "रद्द करें",
+    btnStgBackupReplace:                    "बदलें",
+    msgStgBackupImported:                   "सेटिंग्स आयात की गईं।",
+    msgStgBackupOtherApp:                   "यह फ़ाइल किसी अन्य ऐप द्वारा निर्यात की गई थी।",
+    msgStgBackupBadFile:                    "यह फ़ाइल पढ़ने योग्य सेटिंग्स निर्यात नहीं है। कुछ भी बदला नहीं गया।",
+    msgStgBackupFailed:                     "फ़ाइल लिखी नहीं जा सकी। कुछ भी बदला नहीं गया।",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "नया संस्करण उपलब्ध है:",
@@ -6042,6 +6558,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "বাতিল করুন",
+    lblStgBackup:                           "সেটিংস",
+    msgStgBackupHint:                       "ব্যাকআপ হিসেবে রাখতে বা অন্য কম্পিউটারে সরাতে আপনার সেটিংস এবং তালিকা একটি ফাইলে সংরক্ষণ করে।",
+    btnStgBackupExport:                     "এক্সপোর্ট…",
+    btnStgBackupImport:                     "ইম্পোর্ট…",
+    ttlStgBackupAsk:                        "সেটিংস কি ইম্পোর্ট করবেন?",
+    msgStgBackupAsk:                        "আপনার বর্তমান সেটিংস এবং তালিকা ফাইলটিতে থাকা সেটিংস দিয়ে প্রতিস্থাপিত হবে। বর্তমান সেটিংগুলোর একটি কপি অ্যাপের ডেটা ফোল্ডারে রাখা হয়েছে।",
+    btnStgBackupCancel:                     "বাতিল",
+    btnStgBackupReplace:                    "প্রতিস্থাপন",
+    msgStgBackupImported:                   "সেটিংস ইম্পোর্ট করা হয়েছে।",
+    msgStgBackupOtherApp:                   "এই ফাইলটি অন্য একটি অ্যাপ দ্বারা এক্সপোর্ট করা হয়েছে।",
+    msgStgBackupBadFile:                    "এই ফাইলটি পড়ার উপযোগী কোনো সেটিংস এক্সপোর্ট নয়। কিছুই পরিবর্তন করা হয়নি।",
+    msgStgBackupFailed:                     "ফাইলটি লেখা যায়নি। কিছুই পরিবর্তন করা হয়নি।",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "নতুন সংস্করণ উপলব্ধ:",
@@ -6182,6 +6710,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "منسوخ کریں",
+    lblStgBackup:                           "ترتیبات",
+    msgStgBackupHint:                       "آپ کی سیٹنگز اور لسٹوں کو ایک فائل میں محفوظ کرتا ہے، تاکہ بطور بیک اپ رکھا جا सके یا دوسرے کمپیوٹر پر منتقل کیا جا سکے۔",
+    btnStgBackupExport:                     "برآمد کریں…",
+    btnStgBackupImport:                     "درآمد کریں…",
+    ttlStgBackupAsk:                        "سیٹنگز درآمد کریں؟",
+    msgStgBackupAsk:                        "آپ کی موجودہ ترتیبات اور فہرستیں فائل میں موجود اشیاء سے بدل دی جائیں گی۔ موجودہ کی ایک نقل ایپ کے ڈیٹا فولڈر میں رکھی گئی ہے۔",
+    btnStgBackupCancel:                     "منسوخ کریں",
+    btnStgBackupReplace:                    "تبدیل کریں",
+    msgStgBackupImported:                   "ترتیبات درآمد ہو گئیں۔",
+    msgStgBackupOtherApp:                   "یہ فائل کسی دوسری ایپ کی طرف سے برآمد کی گئی تھی۔",
+    msgStgBackupBadFile:                    "یہ فائل پڑھنے کے قابل ترتیبات کی برآمد نہیں ہے۔ کچھ تبدیل نہیں کیا گیا۔",
+    msgStgBackupFailed:                     "فائل لکھی نہیں جا سکی۔ کچھ تبدیل نہیں کیا گیا۔",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "نیا ورژن دستیاب ہے:",
@@ -6322,6 +6862,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Ghairi",
+    lblStgBackup:                           "Mipangilio",
+    msgStgBackupHint:                       "Huhifadhi mipangilio na orodha zako katika faili moja, ili kuweka kama nakala rudufu au kuhamisha kwenye kompyuta nyingine.",
+    btnStgBackupExport:                     "Hamisha nje…",
+    btnStgBackupImport:                     "Leta ndani…",
+    ttlStgBackupAsk:                        "Leta mipangilio?",
+    msgStgBackupAsk:                        "Mipangilio na orodha zako za sasa zitabadilishwa na zile zilizomo kwenye faili. Nakala ya za sasa imehifadhiwa kwenye folda ya data ya programu.",
+    btnStgBackupCancel:                     "Ghairi",
+    btnStgBackupReplace:                    "Badilisha",
+    msgStgBackupImported:                   "Mipangilio imeletwa ndani.",
+    msgStgBackupOtherApp:                   "Faili hii imesafirishwa nje na programu nyingine.",
+    msgStgBackupBadFile:                    "Faili hii sio usafirishaji wa mipangilio inayoweza kusomwa. Hakuna kilichobadilishwa.",
+    msgStgBackupFailed:                     "Imeshindwa kuandika faili. Hakuna kilichobadilishwa.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Toleo jipya linapatikana:",
@@ -6462,6 +7014,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "ਰੱਦ ਕਰੋ",
+    lblStgBackup:                           "ਸੈਟਿੰਗਾਂ",
+    msgStgBackupHint:                       "ਬیکअप ਵਜੋਂ ਰੱਖਣ ਜਾਂ ਦੂਜੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਭੇਜਣ ਲਈ ਤੁਹਾਡੀਆਂ ਸੈਟਿੰਗਾਂ ਅਤੇ ਸੂਚੀਆਂ ਨੂੰ ਇੱਕ ਫਾਇਲ ਵਿੱਚ ਸੰਭਾਲਦਾ ਹੈ।",
+    btnStgBackupExport:                     "ਐਕਸਪੋਰਟ…",
+    btnStgBackupImport:                     "ਇੰਪੋਰਟ…",
+    ttlStgBackupAsk:                        "ਕ کی ਸੈਟਿੰਗਾਂ ਇੰਪੋਰਟ ਕਰਨੀਆਂ ਹਨ?",
+    msgStgBackupAsk:                        "ਤੁਹਾਡੀਆਂ ਮੌਜੂਦਾ ਸੈਟਿੰਗਾਂ ਅਤੇ ਸੂਚੀਆਂ ਨੂੰ ਫਾਈਲ ਵਿੱਚ ਮੌਜੂਦ ਸੈਟਿੰਗਾਂ ਨਾਲ ਬਦਲ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਮੌਜੂਦਾ ਸੈਟਿੰਗਾਂ ਦੀ ਇੱਕ ਕਾਪੀ ਐਪ ਦੇ ਡਾਟਾ ਫੋਲਡਰ ਵਿੱਚ ਰੱਖੀ ਗਈ ਹੈ।",
+    btnStgBackupCancel:                     "ਰੱਦ ਕਰੋ",
+    btnStgBackupReplace:                    "ਬਦలో",
+    msgStgBackupImported:                   "ਸੈਟਿੰਗਾਂ ਇੰਪੋਰਟ ਕੀਤੀਆਂ ਗਈਆਂ।",
+    msgStgBackupOtherApp:                   "ਇਹ ਫਾਇਲ ਕਿਸੇ ਹੋਰ ਐਪ ਵੱਲੋਂ ਐਕਸਪੋਰਟ ਕੀਤੀ ਗਈ ਸੀ।",
+    msgStgBackupBadFile:                    "ਇਹ ਫਾਇਲ ਪੜ੍ਹਨਯੋਗ ਸੈਟਿੰਗਜ਼ ਐਕਸਪੋਰਟ ਨਹੀਂ ਹੈ। ਕੁਝ ਵੀ ਬਦਲਿਆ ਨਹੀਂ ਗਿਆ।",
+    msgStgBackupFailed:                     "ਫਾਇਲ ਲਿਖੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਕੁਝ ਵੀ ਬਦلਿਆ ਨਹੀਂ ਗਿਆ।",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "ਨਵਾਂ ਸੰਸਕਰਨ ਉਪਲਬਧ ਹੈ:",
@@ -6602,6 +7166,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Soke",
+    lblStgBackup:                           "Saituna",
+    msgStgBackupHint:                       "Yana adana saitunanka da jerinka a cikin fayil ɗaya, don ajiyewa a matsayin madadi ko matsar da shi zuwa wata kwamfuta.",
+    btnStgBackupExport:                     "Fitar da shi…",
+    btnStgBackupImport:                     "Shigo da shi…",
+    ttlStgBackupAsk:                        "A shigo da saituna?",
+    msgStgBackupAsk:                        "Za a may gurbin saitunan ku na yanzu da lissatta ta waɗanda ke cikin fayil ɗin. An adana kwafin na yanzu a cikin babban fayil ɗin bayanai na manhajar.",
+    btnStgBackupCancel:                     "Soke",
+    btnStgBackupReplace:                    "Maye gurbin",
+    msgStgBackupImported:                   "An shigo da saitunan.",
+    msgStgBackupOtherApp:                   "Wannan fayil ɗin wata app ce ta fitar da shi.",
+    msgStgBackupBadFile:                    "Wannan fayil ba fitowar saituna ba ce da za a iya karantawa. Ba a canza komai ba.",
+    msgStgBackupFailed:                     "Ba a iya rubuta fayil ɗin ba. Ba a canza komai ba.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Sabon sigar yana nan:",
@@ -6742,6 +7318,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Fagilee",
+    lblStgBackup:                           "Eto",
+    msgStgBackupHint:                       "Ṣe afipamọ awọn eto ati awọn atതും rẹ sinu faili kan, lati tọju bi àfikún ipamọ tabi gbe lọ si kọmputa miiran.",
+    btnStgBackupExport:                     "Gbejade…",
+    btnStgBackupImport:                     "Gbe wọle…",
+    ttlStgBackupAsk:                        "Ṣe o fẹ gbe awọn eto wọle?",
+    msgStgBackupAsk:                        "Awọn eto ati awọn atҷ awoṣe rẹ lọwọlọwọ yoo rọpo pẹlu awọn ti o wa ninu faili naa. A yoo tọju awọti ti awọn ti isisiyi sinu folda data app naa.",
+    btnStgBackupCancel:                     "Fagile",
+    btnStgBackupReplace:                    "Rọpo",
+    msgStgBackupImported:                   "A ti gbe awọn eto wọle.",
+    msgStgBackupOtherApp:                   "Ohun elo miiran lo gbe faili yii jade.",
+    msgStgBackupBadFile:                    "Faili yii kii ṣe gbigbe eto jade ti o le ka. A ko yipada nkan kan.",
+    msgStgBackupFailed:                     "Ko le kọ faili naa. A ko yipada nkan kan.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "Ẹya tuntun wa:",
@@ -6882,6 +7470,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "రద్దు చేయి",
+    lblStgBackup:                           "అమరికలు",
+    msgStgBackupHint:                       "మీ సెట్టింగ్‌లు మరియు జాబితాలను ఒకే ఫైల్‌లో సేవ్ చేస్తుంది, బ్యాకప్‌గా ఉంచడానికి లేదా వేరే కంప్యూటర్‌కు తరలించడానికి.",
+    btnStgBackupExport:                     "ఎగుమతి చేయి…",
+    btnStgBackupImport:                     "దిగుమతి చేయి…",
+    ttlStgBackupAsk:                        "సెట్టింగ్‌లను దిగుమతి చేయాలా?",
+    msgStgBackupAsk:                        "మీ ప్రస్తుత సెట్టింగ్‌లు మరియు జాబితాలు ఫైల్‌లోని వాటితో భర్తీ చేయబడతాయి. ప్రస్తుత వాటి కాపీ యాప్ డేటా ఫోల్డర్‌లో ఉంచబడుతుంది.",
+    btnStgBackupCancel:                     "రద్దు చేయి",
+    btnStgBackupReplace:                    "భర్తీ చేయి",
+    msgStgBackupImported:                   "సెట్టింగ్‌లు దిగుమతి చేయబడ్డాయి.",
+    msgStgBackupOtherApp:                   "ఈ ఫైల్ మరొక యాప్ ద్వారా ఎగుమతి చేయబడింది.",
+    msgStgBackupBadFile:                    "ఈ ఫైల్ చదవదగిన సెట్టింగ్‌ల ఎగుమతి కాదు. ఏదీ మార్చబడలేదు.",
+    msgStgBackupFailed:                     "ఫైల్‌ను వ్రాయలేకపోయింది. ఏదీ మార్చబడలేదు.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "కొత్త వెర్షన్ అందుబాటులో ఉంది:",
@@ -7022,6 +7622,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "रद्द करा",
+    lblStgBackup:                           "सेटिंग्ज",
+    msgStgBackupHint:                       "बॅकअप म्हणून ठेवण्यासाठी किंवा इतर संगणकावर हलवण्यासाठी तुमची सेटिंग्ज आणि याद्या एकाच फाईलमध्ये सेव्ह करते.",
+    btnStgBackupExport:                     "एक्सपोर्ट…",
+    btnStgBackupImport:                     "इमपोर्ट…",
+    ttlStgBackupAsk:                        "सेटिंग्ज इमपोर्ट करायच्या का?",
+    msgStgBackupAsk:                        "तुमची सध्याची सेटिंग्ज आणि याद्या फाईलमधील सेटिंग्जने बदलल्या जातील. सध्याच्या सेटिंग्जची प्रत ॲपच्या डेटा फोल्डरमध्ये ठेवली आहे.",
+    btnStgBackupCancel:                     "रद्द करा",
+    btnStgBackupReplace:                    "बदला",
+    msgStgBackupImported:                   "सेटिंग्ज इम्पोर्ट केल्या.",
+    msgStgBackupOtherApp:                   "ही फाइल अन्य App द्वारे निर्यात केली गेली आहे.",
+    msgStgBackupBadFile:                    "ही फाइल वाचण्यायोग्य सेटिंग्ज निर्यात नाही. काहीही बदलले नाही.",
+    msgStgBackupFailed:                     "फाइल लिहू शकली नाही. काहीही बदलले नाही.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "नवीन आवृत्ती उपलब्ध आहे:",
@@ -7162,6 +7774,18 @@ const TRANSLATIONS = {
 
     // Prefix:Global - Scope:shared across all apps
     btnGlobalCancel:                        "Kanselahin",
+    lblStgBackup:                           "Mga Setting",
+    msgStgBackupHint:                       "I-save ang iyong mga setting at listahan sa isang file, para panatilihin bilang backup o ilipat sa ibang computer.",
+    btnStgBackupExport:                     "I-export…",
+    btnStgBackupImport:                     "I-import…",
+    ttlStgBackupAsk:                        "I-import ang mga setting?",
+    msgStgBackupAsk:                        "Ang iyong kasalukuyang mga setting at listahan ay papalitan ng mga nasa file. Ang kopya ng mga kasalukuyan ay itatago sa folder ng data ng app.",
+    btnStgBackupCancel:                     "Kanselahin",
+    btnStgBackupReplace:                    "Palitan",
+    msgStgBackupImported:                   "Na-import na ang mga setting.",
+    msgStgBackupOtherApp:                   "Ang file na ito ay na-export ng ibang app.",
+    msgStgBackupBadFile:                    "Ang file na ito ay hindi nababasang export ng mga setting. Walang binago.",
+    msgStgBackupFailed:                     "Hindi ma-isulat ang file. Walang binago.",
 
     // Prefix:Update - Scope:in-app update notification banner
     lblUpdateAvailable:                     "May bagong bersyon:",

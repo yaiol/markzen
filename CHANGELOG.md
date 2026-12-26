@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.16 — 2026-12-26
+
+- Settings > General exports your language, theme, fonts, font size, style template, view mode and split position to a file and imports them back
+- The settings pages are spaced without separator lines
+
 ## 1.0.15 — 2026-11-28
 
 - Lines starting with `:` are now indented in MediaWiki documents, and `*:` or `#:` lines sit one step to the right of their list item; in 1.0.14 they showed with no indent of their own

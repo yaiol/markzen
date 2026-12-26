@@ -22,16 +22,18 @@ function injectSplitterStyle() {
   el.textContent =
     '.uis-pnl-splitter{width:4px;flex-shrink:0;cursor:col-resize;background:transparent;position:relative;z-index:10;align-self:stretch}' +
     '.uis-pnl-splitter:hover{background:color-mix(in srgb,var(--uis-pnl-splitter-accent) 40%,transparent)}' +
-    '.uis-pnl-splitter:active{background:var(--uis-pnl-splitter-accent)}';
+    '.uis-pnl-splitter:active{background:var(--uis-pnl-splitter-accent)}' +
+    '.uis-pnl-splitter.horizontal{width:auto;height:4px;cursor:row-resize}';
   document.head.appendChild(el);
 }
 
-export function UisPnlSplitter({ theme, onResizeStart, style, title, ...rest }) {
+// `horizontal` turns it into the bar between a part above and a part below (row-resize).
+export function UisPnlSplitter({ theme, horizontal, onResizeStart, style, title, ...rest }) {
   useEffect(injectSplitterStyle, []);
   const accent = SPLITTER_ACCENT[theme] || SPLITTER_ACCENT.dark;
   return (
     <div
-      className="uis-pnl-splitter"
+      className={horizontal ? 'uis-pnl-splitter horizontal' : 'uis-pnl-splitter'}
       title={title}
       onMouseDown={onResizeStart}
       style={{ ...style, ['--uis-pnl-splitter-accent']: accent }}

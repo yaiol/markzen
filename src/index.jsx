@@ -5,6 +5,7 @@ import pkg from '../package.json';
 import { loadLang } from './i18n-gen';
 import './assets/uis-colors.css';
 import './assets/uis-app.css';
+import './assets/uis-fld-labelled.css';
 import './assets/uis-listview.css';
 
 // ⚠ the active language chunk is awaited BEFORE the first render, so a non-English

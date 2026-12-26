@@ -244,6 +244,27 @@ function startServer(callback) {
     }
   });
 
+  // Settings export / import (Settings > General). The page writes and reads the file's content; only the disk is here.
+  const settingsFilter = [{ name: "JSON", extensions: ["json"] }];
+  api.post("/settings-export", async (req, res) => {
+    const { text, fileName } = req.body;
+    const result = await dialog.showSaveDialog(mainWindow, { defaultPath: fileName, filters: settingsFilter });
+    if (result.canceled || !result.filePath) { res.json(null); return; }
+    try { fs.writeFileSync(result.filePath, text, "utf8"); res.json({ ok: true }); }
+    catch (e) { res.status(500).json({ error: String(e) }); }
+  });
+  api.post("/settings-import", async (req, res) => {
+    const result = await dialog.showOpenDialog(mainWindow, { properties: ["openFile"], filters: settingsFilter });
+    if (result.canceled || !result.filePaths.length) { res.json(null); return; }
+    try { res.json({ text: fs.readFileSync(result.filePaths[0], "utf8") }); }
+    catch (e) { res.status(500).json({ error: String(e) }); }
+  });
+  // What was there before an import. It is an export like any other: it can be imported.
+  api.post("/settings-keep", (req, res) => {
+    try { fs.writeFileSync(path.join(app.getPath("userData"), "before-import.json"), req.body.text, "utf8"); res.json({ ok: true }); }
+    catch (e) { res.status(500).json({ error: String(e) }); }
+  });
+
   api.get("/pending-file", (req, res) => {
     const fp = pendingFiles.shift() || null;
     if (!fp) { res.json(null); return; }

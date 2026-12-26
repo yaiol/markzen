@@ -1,7 +1,7 @@
 {
   "name": "markzen",
   "productName": "Markzen",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "license": "MIT",
   "description": "Markdown editor with live preview that reads eight markup languages and exports to 20+ formats.",
   "private": true,

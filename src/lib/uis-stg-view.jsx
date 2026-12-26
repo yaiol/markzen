@@ -15,6 +15,7 @@
 //   - tabs         : the app's own tabs, [{ key, label, icon, content }], placed between
 //                    General and About
 //   - aboutExtra   : content rendered BELOW the About block
+//   - logo, maker  : the About picture and the "by …" name (default: yaiol's)
 // ⚠ an app ADDS after the common part, it never replaces or reorders it. An app that
 // needs Theme gone or moved is a catalog decision, not a local override.
 //
@@ -36,7 +37,7 @@ import yaiolLogo from '../assets/yaiol-logo.svg';
 export function UisStgView({
   t, appName, appVersion, languages,
   lang, setLang, theme, setTheme,
-  generalExtra, tabs = [], aboutExtra,
+  generalExtra, news, setNews, backup, tabs = [], aboutExtra, logo = yaiolLogo, maker = 'yaiol',
   onClose,
 }) {
   const [activeTab, setActiveTab] = useState('general');
@@ -107,7 +108,7 @@ export function UisStgView({
           {languages.map(l => <option key={l.key} value={l.key}>{l.label}</option>)}
         </select>
       </div>
-      <div className="uis-fld-labelled divider">
+      <div className="uis-fld-labelled spaced">
         <label className="uis-fld-labelled-label">{t('lblStgGeneralTheme')}</label>
         <div className="uis-opt-set">
           {[
@@ -122,15 +123,22 @@ export function UisStgView({
         </div>
       </div>
       {generalExtra}
+      {/* The General tab's order is this page's and no app's: Language, Theme, generalExtra, news, backup. */}
+      {news !== undefined && (
+        <div className="uis-fld-labelled spaced">
+          <label className="uis-chk-lbl"><input type="checkbox" className="uis-chk-box" checked={news} onChange={e => setNews(e.target.checked)} />{t('lblStgGeneralNews')}</label>
+        </div>
+      )}
+      {backup}
     </>
   );
 
   const about = (
     <>
       <div className="uis-dlg-about">
-        <img className="uis-dlg-about-logo" src={yaiolLogo} alt="yaiol" />
+        <img className="uis-dlg-about-logo" src={logo} alt={maker} />
         <div className="uis-dlg-about-text">
-          <div className="uis-dlg-about-id">{appName} <b>v{appVersion}</b> by yaiol</div>
+          <div className="uis-dlg-about-id">{appName} <b>v{appVersion}</b> by {maker}</div>
           <div className="uis-dlg-about-desc">{t('msgStgAboutDesc')}</div>
         </div>
       </div>

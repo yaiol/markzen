@@ -14,6 +14,7 @@ import { oneDark } from '@codemirror/theme-one-dark';
 import { FolderOpen, FilePlus, ChevronRight, ChevronUp, ChevronDown, Printer, FileDown, FileCode, Save, SavePlus, Settings, HelpCircle, X, Columns, Edit, Eye, Bold, Italic, Strikethrough, Heading, List, ListOrdered, Quote, Code, Code2, Link, Image, Minus, AlignLeft, AlignCenter, AlignRight, ArrowLeftRight, Search, Check, Table, Palette } from 'lucide-react';
 import { UisIcoGithub } from './lib/uis-icons';
 import { UisStgView } from './lib/uis-stg-view';
+import { UisStgBackup, uisPack, uisUnpack, uisFileName } from './lib/uis-stg-backup';
 import { UisPnlSplitter } from './lib/uis-pnl-splitter';
 import { UisPnlToggle } from './lib/uis-pnl-toggle';
 import { UisPnlList } from './lib/uis-pnl-list';
@@ -813,6 +814,65 @@ function applyAlign(view, spec) {
   return true;
 }
 
+// ─── Settings > General: export the settings to a file, and bring such a file back ───────────────────────────
+// The documents are not settings. `data` in the file holds `settings`: what Markzen remembers in localStorage
+// (language, theme, fonts, font size, style template, view mode, split position). The news switch is shared by
+// every app of the machine and stays.
+// `current()` returns the settings now; `apply(settings)` puts imported ones on screen (the app saves them itself).
+function SettingsBackup({ t, api, app, version, appName, current, apply }) {
+  const [pending, setPending] = useState(null);
+  // The words are looked up at each render: an import may change the language.
+  const [said, setSaid] = useState('');
+
+  const call = async (route, body) => {
+    const res = await fetch(`${api}/${route}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
+    if (!res.ok) throw new Error(route);
+    return res.json();
+  };
+  const exportText = () => uisPack(app, version, { settings: current() });
+
+  const onExport = async () => {
+    setSaid('');
+    try { await call('settings-export', { text: exportText(), fileName: uisFileName(appName) }); }
+    catch { setSaid('failed'); }
+  };
+
+  const onImport = async () => {
+    setSaid('');
+    try {
+      const picked = await call('settings-import');
+      if (!picked) return;
+      const { data, error } = uisUnpack(app, picked.text);
+      if (error) setSaid(error);
+      else if (!data.settings || typeof data.settings !== 'object') setSaid('bad');
+      else setPending(data.settings);
+    } catch { setSaid('bad'); }
+  };
+
+  const onReplace = async () => {
+    const settings = pending;
+    setPending(null);
+    // No copy of what is there, no import.
+    try { await call('settings-keep', { text: exportText() }); }
+    catch { setSaid('failed'); return; }
+    apply(settings);
+    setSaid('imported');
+  };
+
+  return (
+    <UisStgBackup
+      label={t('lblStgBackup')} hint={t('msgStgBackupHint')}
+      btnExport={t('btnStgBackupExport')} btnImport={t('btnStgBackupImport')}
+      message={said === 'imported' ? t('msgStgBackupImported') : said === 'other' ? t('msgStgBackupOtherApp')
+        : said === 'bad' ? t('msgStgBackupBadFile') : said === 'failed' ? t('msgStgBackupFailed') : ''}
+      failed={!!said && said !== 'imported'}
+      asking={!!pending} askTitle={t('ttlStgBackupAsk')} askText={t('msgStgBackupAsk')}
+      btnCancel={t('btnStgBackupCancel')} btnReplace={t('btnStgBackupReplace')}
+      onExport={onExport} onImport={onImport} onReplace={onReplace} onCancel={() => setPending(null)}
+    />
+  );
+}
+
 export default function App() {
   const [newsEnabled, setNewsEnabled] = useState(true);
   useEffect(() => {
@@ -835,6 +895,22 @@ export default function App() {
   const [fontKeyCode,    setFontKeyCode]    = useState(() => localStorage.getItem(`${STORAGE_PREFIX}-font-code`)    || 'jetbrains-mono');
   const [styleTemplateKey, setStyleTemplateKey] = useState(() => localStorage.getItem(`${STORAGE_PREFIX}-styleTemplate`) || 'standard');
   const [showSettings, setShowSettings] = useState(false);
+  // Imported settings (Settings > General): a value of the wrong kind leaves what is there. The effects save them.
+  function applySettings(s) {
+    const text = (value, set) => { if (typeof value === 'string' && value) set(value); };
+    const oneOf = (value, allowed, set) => { if (allowed.includes(value)) set(value); };
+    const number = (value, low, high, set) => { if (Number.isFinite(value)) set(Math.min(high, Math.max(low, value))); };
+    oneOf(s.lang, LANGUAGES.map(l => l.code), setLang);
+    oneOf(s.theme, ['light', 'dark'], setThemeKey);
+    text(s.fontHeading, setFontKeyHeading);
+    text(s.fontBody, setFontKeyBody);
+    text(s.fontCode, setFontKeyCode);
+    text(s.styleTemplate, setStyleTemplateKey);
+    number(s.fontSize, 8, 48, setFontSize);
+    oneOf(s.centerMode, ['split', 'single'], setCenterMode);
+    oneOf(s.centerView, ['editor', 'render'], setCenterView);
+    number(s.splitRatio, 0.15, 0.85, setSplitRatio);
+  }
   // The window bar: its three buttons act through the main process, which also says when the window is maximized.
   const windowBar = LbsHokWindow(API);
   const [showConvertMenu, setShowConvertMenu] = useState(false);
@@ -2581,9 +2657,18 @@ export default function App() {
             <UisStgView
               t={t} appName={APP_NAME} appVersion={APP_VERSION_BUILD} languages={LANGUAGES}
               lang={lang} setLang={setLang} theme={themeKey} setTheme={setThemeKey}
-              generalExtra={(
-                <div className="uis-fld-labelled divider"><label className="uis-chk-lbl"><input type="checkbox" className="uis-chk-box" checked={newsEnabled} onChange={e => toggleNews(e.target.checked)} />{t('lblStgGeneralNews')}</label></div>
-              )}
+              news={newsEnabled}
+              setNews={toggleNews}
+              backup={
+                <SettingsBackup
+                  t={t} api={API} app={pkg.name} version={APP_VERSION} appName={APP_NAME}
+                  current={() => ({
+                    lang, theme: themeKey, fontHeading: fontKeyHeading, fontBody: fontKeyBody, fontCode: fontKeyCode,
+                    fontSize, styleTemplate: styleTemplateKey, centerMode, centerView, splitRatio,
+                  })}
+                  apply={applySettings}
+                />
+              }
               onClose={closeSettings}
             />
           )}
